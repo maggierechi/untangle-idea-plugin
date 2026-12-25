@@ -15,49 +15,62 @@ This plugin does the repeated work and leaves you the three decisions that matte
 ## How it works
 
 ```mermaid
-flowchart TD
-  IDEA["/start-app-research<br/>your idea, in your words"] --> BRIEF["Untangle<br/>a short brief"]
-  BRIEF --> S1{{"Stop 1<br/>Is this what you mean?"}}
-  S1 --> U["user-researcher"] & C["competitor-researcher"] & S["science-researcher"] & X["ux-researcher"]
-  U & C & S & X --> K["idea-critic<br/>argues against it"]
-  K --> S2{{"Stop 2<br/>Go, test first or drop?"}}
-  S2 -- "go" --> PLAN["MVP plan"]
-  PLAN --> S3{{"Stop 3<br/>Is this the right MVP?"}}
-  S3 --> W["Wireframe"]
-  W -. "only when you ask" .-> P["Clickable prototype"]
+flowchart LR
+  subgraph Entry["Entry"]
+    C["/start-app-research<br/>your idea, in your words"]
+  end
+
+  R{"SKILL.md<br/>Check status"}
+
+  subgraph Steps["Steps"]
+    UNT["1. untangle.md<br/>plays it back, asks questions"]
+    RES["2. research.md<br/>starts four agents"]
+    VER["3. verdict.md<br/>go, test first or drop"]
+    PLAN["4. plan.md<br/>MVP and its screens"]
+    WIRE["5. wireframe.md<br/>every screen, in grey"]
+    PROTO["6. prototype.md<br/>clickable version"]
+  end
+
+  subgraph Agents["Agents"]
+    TEAM["user-researcher<br/>competitor-researcher<br/>science-researcher<br/>ux-researcher"]
+    CRIT["idea-critic"]
+  end
+
+  subgraph Folder["Your idea's folder"]
+    CON[("concept.md<br/>brief → verdict → plan")]
+    FIND[("research.md")]
+    WF[("wireframe.html")]
+    PF[("prototype.html")]
+  end
+
+  C --> R
+  R -- "new idea" --> UNT
+  R -- "brief agreed" --> RES
+  R -- "researched" --> VER
+  R -- "go" --> PLAN
+  R -- "plan agreed" --> WIRE
+  R -. "you ask for it" .-> PROTO
+  RES -- "runs at once" --> TEAM
+  VER -- "runs" --> CRIT
+  UNT -- "writes" --> CON
+  TEAM -- "findings" --> FIND
+  CRIT -- "verdict" --> CON
+  PLAN -- "writes" --> CON
+  WIRE -- "writes" --> WF
+  PROTO -- "writes" --> PF
 ```
 
-## Architecture
+The **Status** in `concept.md` keeps the steps connected: nothing is researched until you agree the brief, and nothing is drawn until you agree the plan.
+
+It stops for you three times: to agree the brief, to choose go, test first or drop, and to agree the plan.
+
+## The parts
 
 Three kinds of parts, each with one job:
 
 - **Command:** the button you press. It only starts the skill.
 - **Skill:** the project manager. It talks to you, decides what happens next and writes the files.
 - **Agents:** the specialists. Each one gets the brief, works separately and reports back to the skill. They never talk to you.
-
-```mermaid
-flowchart LR
-  CMD["Command<br/>/start-app-research"] --> SKILL["Skill<br/>SKILL.md"]
-
-  SKILL --> G1["1. Untangle"]
-  SKILL --> G2["2. Research"]
-  SKILL --> G3["3. Verdict"]
-  SKILL --> G4["4. Plan"]
-  SKILL --> G5["5. Wireframe"]
-  SKILL -. "if you ask" .-> G6["6. Prototype"]
-
-  G2 --> A1(["user-researcher"]) & A2(["competitor-researcher"]) & A3(["science-researcher"]) & A4(["ux-researcher"])
-  G3 --> A5(["idea-critic"])
-
-  G1 ---> F1[("concept.md<br/>brief")]
-  A1 & A2 & A3 & A4 --> F2[("research.md")]
-  A5 --> F3[("concept.md<br/>verdict")]
-  G4 ---> F4[("concept.md<br/>plan")]
-  G5 ---> F5[("wireframe.html")]
-  G6 ---> F6[("prototype.html")]
-```
-
-Read it left to right: the skill opens one step guide at a time, steps 2 and 3 call agents (rounded), and every step ends in a saved file. The skill does the writing; agents only report back.
 
 ### The agents
 
