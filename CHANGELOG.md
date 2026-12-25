@@ -2,6 +2,10 @@
 
 Bump the version in `.claude-plugin/plugin.json` whenever a change affects how the research, verdict or drawings behave.
 
+## 1.3.0
+
+- Every generated file now credits the plugin: one line at the end of the documents, a small footer in the wireframe and a hidden comment in the prototype. Ask for it to be left out if you do not want it.
+
 ## 1.2.1
 
 - Renamed from App Research Plugin to Untangle Idea. The command is now `/untangle-idea`.

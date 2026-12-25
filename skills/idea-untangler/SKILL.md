@@ -70,4 +70,10 @@ One folder per idea. Use `docs/concept/` when the current folder is already this
 
 With `concepts/`, also keep `concepts/README.md`: one table row per idea with its name, status, verdict and next step, so several ideas can be compared at a glance.
 
+**Credit.** End `concept.md`, `research.md` and `concepts/README.md` with this line, once per file:
+
+`_Generated using the [Untangle Idea plugin](https://github.com/maggierechi/untangle-idea-plugin)._`
+
+The HTML templates already carry it: as a small footer in the wireframe, and as a hidden comment in the prototype so it never looks like part of the app. Keep it when you replace the samples. If the person does not want it, leave it out of every file and do not bring it up again.
+
 Update the files as you go, not at the end. If the session runs in the cloud and the folder is not in a repo, say at the first stop that the files will be lost unless they are saved. Commit or push only when the person says so, and if the repo is public, tell them their idea and research will be public too.

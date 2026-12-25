@@ -92,3 +92,7 @@
 ## Assumptions made along the way
 
 -
+
+---
+
+_Generated using the [Untangle Idea plugin](https://github.com/maggierechi/untangle-idea-plugin)._
