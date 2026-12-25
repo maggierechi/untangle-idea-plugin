@@ -9,6 +9,7 @@ description: >-
   Use when someone has a new app idea, asks whether an app could work, who
   would use it or how many, how it could make money, or wants an MVP plan for something with no
   designs yet. Not for adding a feature to an existing app. Writes no app code.
+user-invocable: false
 ---
 
 # Untangle Idea

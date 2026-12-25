@@ -5,6 +5,7 @@ Bump the version in `.claude-plugin/plugin.json` whenever a change affects how t
 ## 1.3.0
 
 - Every generated file now credits the plugin: one line at the end of the documents, a small footer in the wireframe and a hidden comment in the prototype. Ask for it to be left out if you do not want it.
+- Only `/untangle-idea` shows in the `/` menu. The `idea-untangler` skill behind it is hidden there, and works as before.
 
 ## 1.2.1
 
