@@ -1,0 +1,12 @@
+{
+  "name": "app-research-plugin",
+  "description": "Research an app idea and plan its MVP before writing any code.",
+  "owner": { "name": "Megi" },
+  "plugins": [
+    {
+      "name": "app-research-plugin",
+      "source": "./",
+      "description": "Explain an app idea once. Get user, competitor, science and UX research, a verdict, an MVP plan and a wireframe."
+    }
+  ]
+}

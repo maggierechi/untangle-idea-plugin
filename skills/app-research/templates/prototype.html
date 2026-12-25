@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prototype: Tool shelf</title>
+<!--
+  Replace the title, the variables, the styles under "This app" and every screen.
+  Each screen is <section class="screen" id="..."> and opens from <a href="#id">.
+  The first screen is the start. The sample is plain on purpose: do not reuse its look.
+-->
+<style>
+  :root { --paper: #fff; --ink: #1d1d1d; --quiet: #5c5c5c; --main: #1d1d1d; --on-main: #fff; --type: system-ui, sans-serif; }
+
+  /* Frame: full screen on a phone, a phone-sized window on a computer */
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--paper); color: var(--ink); font: 17px/1.45 var(--type); }
+  .screen { display: none; flex-direction: column; gap: 16px; min-height: 100dvh; padding: max(20px, env(safe-area-inset-top)) 20px max(20px, env(safe-area-inset-bottom)); background: var(--paper); }
+  .screen.on { display: flex; }
+  .screen:focus { outline: none; }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  @media (min-width: 600px) {
+    body { display: grid; place-items: center; background: #d9d9d9; }
+    .phone { width: 390px; height: min(844px, 96vh); overflow: auto; border-radius: 28px; background: var(--paper); }
+    .screen { min-height: 100%; }
+  }
+
+  /* This app */
+  h1 { margin: 0; font-size: 26px; line-height: 1.2; }
+  p { margin: 0; }
+  a { color: inherit; }
+  .quiet { color: var(--quiet); font-size: 15px; }
+  .back { align-self: flex-start; min-height: 44px; display: flex; align-items: center; }
+  .item { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid currentColor; text-decoration: none; }
+  .item > :last-child { flex: none; }
+  .action { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: auto; padding: 8px 16px; background: var(--main); color: var(--on-main); text-decoration: none; }
+</style>
+</head>
+<body>
+<main class="phone">
+
+  <section class="screen" id="find" aria-label="Find">
+    <h1>What do you need to borrow?</h1>
+    <p class="quiet">Within a 10 minute walk</p>
+    <div>
+      <a class="item" href="#tool"><span>Cordless drill, with bits</span><span class="quiet">3 min</span></a>
+    </div>
+  </section>
+
+  <section class="screen" id="tool" aria-label="One tool">
+    <a class="back" href="#find">Back</a>
+    <h1>Cordless drill, with bits</h1>
+    <p>Good for wood and plaster. Too weak for concrete.</p>
+    <a class="action" href="#asked">Ask to borrow it</a>
+  </section>
+
+  <section class="screen" id="asked" aria-label="Asked">
+    <h1>Ines has your request</h1>
+    <p>She usually answers the same evening.</p>
+    <a class="action" href="#find">Back to tools</a>
+  </section>
+
+</main>
+<script>
+  const screens = [...document.querySelectorAll('.screen')];
+  function show() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const next = screens.find(s => s.id === id) || screens[0];
+    screens.forEach(s => s.classList.toggle('on', s === next));
+    document.querySelector('.phone').scrollTop = 0;
+    scrollTo(0, 0);
+    next.tabIndex = -1;
+    next.focus({ preventScroll: true });
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    if (!screens.some(s => '#' + s.id === a.getAttribute('href'))) console.error('Link to a missing screen:', a.getAttribute('href'));
+  });
+  addEventListener('hashchange', show);
+  show();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "app-research-plugin",
+  "version": "1.0.0",
+  "description": "Turns a rough app idea into a clear brief, researches users, competitors, science and UX in parallel, gives an honest verdict, then plans the MVP and draws its wireframe.",
+  "author": { "name": "Megi" },
+  "keywords": ["app-idea", "user-research", "competitor-analysis", "market-size", "ux", "mvp", "wireframe", "prototype"]
+}

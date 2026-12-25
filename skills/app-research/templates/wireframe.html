@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframe: Tool shelf</title>
+<!-- Replace the title, the header and every sample screen. Keep the styles grey. -->
+<style>
+  :root { --w: 340px; --h: 700px; --ink: #222; --mid: #666; --line: #999; --fill: #e4e4e4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px 20px 64px; background: #f3f3f3; color: var(--ink); font: 16px/1.45 system-ui, sans-serif; }
+  header { max-width: 65ch; margin: 0 0 32px; }
+  h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.2; }
+  p { margin: 0; }
+  .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--w), 100%), 1fr)); gap: 44px 32px; }
+  figure { margin: 0; width: 100%; max-width: var(--w); }
+  figcaption { min-height: 76px; margin-bottom: 10px; font-size: 14px; color: var(--mid); }
+  figcaption b { display: block; font-size: 17px; color: var(--ink); }
+
+  /* The screen, and the parts to build with */
+  .screen { display: flex; flex-direction: column; gap: 14px; width: 100%; min-height: var(--h); padding: 20px 18px; background: #fff; border: 2px solid var(--ink); border-radius: 22px; }
+  .bar { display: flex; justify-content: space-between; align-items: center; min-height: 44px; }
+  .title { font-size: 22px; font-weight: 650; line-height: 1.2; }
+  .small { font-size: 14px; color: var(--mid); }
+  .button { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 14px; background: var(--ink); color: #fff; text-align: center; }
+  .button.quiet { background: none; color: var(--ink); border: 1.5px solid var(--ink); }
+  .field { min-height: 48px; padding: 12px; border: 1.5px solid var(--line); color: var(--mid); }
+  .row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .row > :last-child { flex: none; }
+  .picture { display: grid; place-items: center; min-height: 150px; padding: 12px; color: var(--ink); font-size: 14px; text-align: center; border: 1.5px solid var(--line);
+    background: linear-gradient(to top right, transparent calc(50% - 1px), #c4c4c4 50%, transparent calc(50% + 1px)), linear-gradient(to bottom right, transparent calc(50% - 1px), #c4c4c4 50%, transparent calc(50% + 1px)), var(--fill); }
+  .picture span { padding: 2px 8px; background: #fff; }
+  .end { margin-top: auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tool shelf</h1>
+  <p>Borrow a tool from a neighbour instead of buying one. Grey on purpose: check what is on each screen and where it sits, not how it looks.</p>
+</header>
+
+<main class="board">
+
+  <figure>
+    <figcaption><b>1. Find</b>Look for a tool nearby. Leads to 2, or 4 if nothing is found.</figcaption>
+    <div class="screen" id="find">
+      <div class="title">What do you need to borrow?</div>
+      <div class="field">Drill, ladder, tile cutter</div>
+      <div class="small">Within a 10 minute walk</div>
+      <div>
+        <div class="row"><span>Cordless drill, with bits</span><span class="small">3 min</span></div>
+        <div class="row"><span>Extending ladder, 3.8 m</span><span class="small">4 min</span></div>
+        <div class="row"><span>Wallpaper steamer that needs a new hose</span><span class="small">9 min</span></div>
+      </div>
+      <div class="button quiet end">Lend something of mine</div>
+    </div>
+  </figure>
+
+  <figure>
+    <figcaption><b>2. One tool</b>Decide whether it is the right one. Leads to 3.</figcaption>
+    <div class="screen" id="tool">
+      <div class="bar"><span>Back</span></div>
+      <div class="picture"><span>Photo of the drill in its case</span></div>
+      <div class="title">Cordless drill, with bits</div>
+      <p>Good for wood and plaster. Too weak for concrete. The second battery is nearly dead.</p>
+      <p class="small">Ines, 3 minutes away. Has lent it 11 times.</p>
+      <div class="button end">Ask to borrow it</div>
+    </div>
+  </figure>
+
+  <figure>
+    <figcaption><b>3. Agree a time</b>Settle pick-up and return together. Leads back to 1.</figcaption>
+    <div class="screen" id="time">
+      <div class="bar"><span>Back</span></div>
+      <div class="title">When suits you?</div>
+      <div class="row"><span>Pick up</span><span>Sat, 10:00</span></div>
+      <div class="row"><span>Bring back</span><span>Sun, by 18:00</span></div>
+      <div class="field" style="min-height:120px">Say what it is for, so Ines can tell you if it will work</div>
+      <div class="button end">Send to Ines</div>
+    </div>
+  </figure>
+
+  <figure>
+    <figcaption><b>4. Nothing found</b>The empty version of 1. Still gives them something to do.</figcaption>
+    <div class="screen" id="find-empty">
+      <div class="title">What do you need to borrow?</div>
+      <div class="field" style="color:var(--ink)">Tile cutter</div>
+      <p>Nobody nearby has listed a tile cutter.</p>
+      <div class="button">Ask the neighbours</div>
+      <div class="button quiet">Look up to 30 minutes away</div>
+    </div>
+  </figure>
+
+</main>
+</body>
+</html>
