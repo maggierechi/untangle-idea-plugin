@@ -24,7 +24,7 @@ flowchart LR
 
   subgraph Steps["Steps"]
     UNT["1. untangle.md<br/>plays it back, asks questions"]
-    RES["2. research.md<br/>starts four agents"]
+    RES["2. research.md<br/>starts six agents"]
     VER["3. verdict.md<br/>go, test first or drop"]
     PLAN["4. plan.md<br/>MVP and its screens"]
     WIRE["5. wireframe.md<br/>every screen, in grey"]
@@ -32,13 +32,16 @@ flowchart LR
   end
 
   subgraph Agents["Agents"]
-    TEAM["user-researcher<br/>competitor-researcher<br/>science-researcher<br/>ux-researcher"]
-    CRIT["idea-critic"]
+    TEAM["user-researcher<br/>competitor-researcher<br/>science-researcher<br/>ux-researcher<br/>reach-researcher"]
+    FIN["financial-researcher"]
+    SIDES["idea-champion<br/>idea-critic"]
   end
 
   subgraph Folder["Your idea's folder"]
-    CON[("concept.md<br/>brief → verdict → plan")]
+    B[("concept.md<br/>brief")]
     FIND[("research.md")]
+    V[("concept.md<br/>verdict")]
+    P[("concept.md<br/>plan")]
     WF[("wireframe.html")]
     PF[("prototype.html")]
   end
@@ -51,11 +54,13 @@ flowchart LR
   R -- "plan agreed" --> WIRE
   R -. "you ask for it" .-> PROTO
   RES -- "runs at once" --> TEAM
-  VER -- "runs" --> CRIT
-  UNT -- "writes" --> CON
+  TEAM -- "numbers, prices" --> FIN
+  VER -- "for and against" --> SIDES
+  UNT -- "writes" --> B
   TEAM -- "findings" --> FIND
-  CRIT -- "verdict" --> CON
-  PLAN -- "writes" --> CON
+  FIN -- "revenue" --> FIND
+  SIDES -- "verdict" --> V
+  PLAN -- "writes" --> P
   WIRE -- "writes" --> WF
   PROTO -- "writes" --> PF
 ```
@@ -80,14 +85,17 @@ Three kinds of parts, each with one job:
 | `competitor-researcher` | What exists already, and what do people complain about? | Step 2 |
 | `science-researcher` | Do studies support the way this app is meant to help? | Step 2 |
 | `ux-researcher` | What works, what annoys people, and what could it feel like? | Step 2 |
-| `idea-critic` | Why would this fail? | Step 3, after reading the research |
+| `reach-researcher` | How would people find it, and where do the first 100 users come from? | Step 2 |
+| `financial-researcher` | How could it earn money, and roughly how much a year? | Step 2, after the other five |
+| `idea-champion` | Why would this work? | Step 3, after the research |
+| `idea-critic` | Why would this fail? | Step 3, at the same time as the champion |
 
 ### Who writes what
 
 | File | Written in | Holds |
 |------|------------|-------|
 | `concept.md` | Steps 1, 3 and 4 | Status, brief, verdict and plan. The skill reads the status to continue where you left off |
-| `research.md` | Step 2 | Everything the four researchers found, with sources |
+| `research.md` | Step 2 | Everything the six researchers found, with sources |
 | `wireframe.html` | Step 5 | Every MVP screen, in grey |
 | `prototype.html` | Step 6 | The clickable version |
 
@@ -96,8 +104,8 @@ Three kinds of parts, each with one job:
 | Step | Result |
 |------|--------|
 | Untangle | The problem, the one thing the app must do well, and the extra ideas saved for later |
-| Research | Users and how many there could be, competitors and their complaints, what the science supports, UX findings |
-| Verdict | Go, test first or drop, with the biggest risk and the cheapest way to test it |
+| Research | Users and how many there could be, competitors and their complaints, what the science supports, UX findings, how people would find it, and how it could earn money |
+| Verdict | Go, test first or drop, with the case for and against it, the biggest risk and the cheapest way to test it |
 | Plan | What is in the MVP, its screens, the look, and the build order |
 | Wireframe | Every MVP screen on one page, in grey, with real words |
 | Prototype | A version you can tap through on your phone, once you ask for it |
@@ -107,11 +115,11 @@ Files are saved in `concepts/<idea>/`, or in `docs/concept/` inside an app's own
 ## What it is careful about
 
 - **Sources.** Every fact is labelled **Read** (the page was opened), **Snippet** (seen only in search results) or **Assumption**.
-- **Numbers.** The number of possible users is a low, likely and high estimate with its steps shown. It is not a forecast.
-- **Bad news.** One agent's only job is to argue against the idea.
+- **Numbers.** The number of possible users is a low, likely and high estimate with its steps shown. The revenue is a hypothesis built on the same numbers. Neither is a forecast.
+- **Bad news.** One agent's only job is to argue against the idea. Another argues for it, and neither sees the other's answer.
 - **Looking AI-made.** The look has to come from the app's own subject, and [ux-rules.md](skills/app-research/ux-rules.md) lists what to avoid.
 
-It is desk research. It does not replace talking to real users, and health, legal or financial claims still need a professional.
+It is desk research. It does not replace talking to real users, and health, legal or financial decisions still need a professional.
 
 ## Install
 
@@ -138,7 +146,7 @@ app-research-plugin/
 │   ├── untangle.md … prototype.md   one guide per step
 │   ├── ux-rules.md              how to avoid an AI-looking app
 │   └── templates/               concept, wireframe and prototype
-└── agents/                      four researchers and the critic
+└── agents/                      six researchers, the champion and the critic
 ```
 
 ## Related

@@ -2,11 +2,12 @@
 name: app-research
 description: >-
   Takes a rough app idea from messy description to MVP wireframe. Untangles
-  the idea into a brief, researches users, competitors, scientific evidence
-  and UX with parallel agents, gives a go / test first / drop verdict, plans
+  the idea into a brief, researches users, competitors, scientific evidence,
+  UX, how people would find it and how it could earn money, hears the case for and against it, gives a
+  go / test first / drop verdict, plans
   the MVP and draws a wireframe. Builds a clickable prototype only when asked.
   Use when someone has a new app idea, asks whether an app could work, who
-  would use it or how many, or wants an MVP plan for something with no
+  would use it or how many, how it could make money, or wants an MVP plan for something with no
   designs yet. Not for adding a feature to an existing app. Writes no app code.
 ---
 

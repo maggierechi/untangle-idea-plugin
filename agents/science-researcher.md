@@ -22,6 +22,7 @@ Also note:
 
 - **Risks:** could it harm someone or make the problem worse? Who should not use it?
 - **Claims to avoid:** health, financial, legal or child-related promises that need evidence or approval. Say when a professional should check.
+- **Privacy and law:** sensitive data the app would hold, such as health, location, children or money, and the main rules that apply in the first countries. Point to the rule. Do not give legal advice.
 
 ## Rules
 
@@ -34,4 +35,4 @@ Also note:
 
 ## Send back
 
-At most 700 words: the mechanism, a table of claims with rating and best source, risks, claims to avoid, and what you could not find.
+At most 700 words: the mechanism, a table of claims with rating and best source, risks, claims to avoid, privacy and law, and what you could not find.

@@ -2,6 +2,14 @@
 
 Bump the version in `.claude-plugin/plugin.json` whenever a change affects how the research, verdict or drawings behave.
 
+## 1.1.0
+
+- Added `financial-researcher`: how the app could earn money, and a rough yearly revenue hypothesis built on the user estimate.
+- Added `reach-researcher`: how people would find the app, and a plan for the first 100 users.
+- Added `idea-champion`: the strongest honest case for the idea. It runs at the same time as `idea-critic`, and neither sees the other's answer.
+- The verdict now includes the money, how to reach people, and both sides.
+- `science-researcher` also covers privacy and law.
+
 ## 1.0.0
 
 First release.

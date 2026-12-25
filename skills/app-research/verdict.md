@@ -4,7 +4,9 @@ Say whether the idea could work, and be useful to someone who hopes the answer i
 
 ## Before deciding
 
-Run the `idea-critic` agent with the brief and `research.md`. Do not give it your opinion. Answer its strongest point in the verdict: accept it, or say which evidence outweighs it.
+Start `idea-champion` and `idea-critic` at the same time, in one message. The champion argues for the idea and the critic against it. Give both the brief and the contents of `research.md`, and nothing else: not your opinion, and not what the other one said.
+
+Then weigh them. Go by the evidence each one uses, not by how convincing it sounds. If both rely on the same fact and read it differently, say which reading fits better and why.
 
 ## Choose one
 
@@ -14,7 +16,7 @@ Run the `idea-critic` agent with the brief and `research.md`. Do not give it you
 | **Test first** | It looks promising, but one belief carries the idea and the evidence for it is weak |
 | **Drop** | A belief the idea depends on looks false, or an existing app already does this well and there is no clear reason to switch |
 
-Take their purpose into account. A crowded market matters for a business and much less for a portfolio piece.
+Take their purpose into account. A crowded market or small revenue matters for a business and much less for a portfolio piece.
 
 If the idea fails but the research shows a better one nearby, describe that version in two sentences.
 
@@ -25,10 +27,12 @@ Write it into **Verdict** in `concept.md` and show it in the chat, in this order
 1. **The verdict** and the main reason, in one or two sentences
 2. **What must be true:** a table with each belief, what the evidence says, and how strong it is (strong, some, weak, none)
 3. **How many people could use it:** low, likely and high, with the assumption that changes the number most
-4. **The gap:** what competitors leave open
-5. **The science:** what it supports, and what the app must not claim
-6. **The biggest risk**, and the cheapest way to test it: what to do, with how many people, and the result that would mean stop
-7. **The strongest argument against it**, from the critic
+4. **The money:** the main way to earn, and the low, likely and high yearly revenue with what the likely figure means in plain words. Call it a hypothesis
+5. **The gap:** what competitors leave open
+6. **Reaching people:** how hard it is, and where the first 100 users would come from
+7. **The science:** what it supports, and what the app must not claim
+8. **The biggest risk**, and the cheapest way to test it: what to do, with how many people, and the result that would mean stop
+9. **Both sides:** the strongest argument for it and the strongest against it, one or two sentences each, and which one weighed more
 
 Keep it to one screen of reading. The detail stays in `research.md`.
 

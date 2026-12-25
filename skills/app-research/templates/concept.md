@@ -37,11 +37,19 @@
 
 **How many people could use it:** low … · likely … · high … (depends most on …)
 
+**How it could earn money:**
+
+**Yearly revenue, as a hypothesis:** low … · likely … · high … (depends most on …)
+
 **The gap:**
+
+**How people would find it, and the first 100 users:**
 
 **The science, and what the app must not claim:**
 
 **The biggest risk, and the cheapest test:**
+
+**The strongest argument for it:**
 
 **The strongest argument against it:**
 
@@ -70,6 +78,8 @@
 | | |
 
 **Look and feel:**
+
+**Money, and what the MVP does about it:**
 
 | Stage | Includes | Move on when |
 |-------|----------|--------------|
