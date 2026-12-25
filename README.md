@@ -1,4 +1,4 @@
-# Idea Untangler
+# Untangle Idea
 
 A Claude Code plugin for people with more app ideas than time. Explain an idea in your own words, as messy as it comes. It untangles the idea, researches whether it could work, tells you honestly, then plans the MVP and draws its wireframe.
 
@@ -126,8 +126,8 @@ It is desk research. It does not replace talking to real users, and health, lega
 In Claude Code in a terminal, run these one at a time:
 
 ```text
-/plugin marketplace add maggierechi/idea-untangler
-/plugin install idea-untangler@idea-untangler
+/plugin marketplace add maggierechi/untangle-idea-plugin
+/plugin install untangle-idea-plugin@untangle-idea-plugin
 ```
 
 `/plugin` is not available in cloud chats. There, add the plugin to your Claude account and start a new chat.
@@ -137,7 +137,7 @@ Needs web search. Results are better when Claude can also open web pages.
 ## What's inside
 
 ```text
-idea-untangler/
+untangle-idea-plugin/
 ├── .claude-plugin/              name, version and install listing
 ├── commands/
 │   └── untangle-idea.md    the command

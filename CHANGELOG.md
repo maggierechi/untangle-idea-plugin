@@ -2,9 +2,9 @@
 
 Bump the version in `.claude-plugin/plugin.json` whenever a change affects how the research, verdict or drawings behave.
 
-## 1.2.0
+## 1.2.1
 
-- Renamed from App Research Plugin to Idea Untangler. The command is now `/untangle-idea`.
+- Renamed from App Research Plugin to Untangle Idea. The command is now `/untangle-idea`.
 
 ## 1.1.0
 

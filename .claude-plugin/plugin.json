@@ -1,6 +1,6 @@
 {
-  "name": "idea-untangler",
-  "version": "1.2.0",
+  "name": "untangle-idea-plugin",
+  "version": "1.2.1",
   "description": "Turns a rough app idea into a clear brief, researches users, competitors, science, UX, reach and how it could earn money, weighs the case for and against it, gives an honest verdict, then plans the MVP and draws its wireframe.",
   "author": { "name": "Megi" },
   "keywords": ["app-idea", "user-research", "competitor-analysis", "market-size", "monetization", "ux", "mvp", "wireframe", "prototype"]
