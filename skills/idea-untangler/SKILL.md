@@ -1,5 +1,5 @@
 ---
-name: app-research
+name: idea-untangler
 description: >-
   Takes a rough app idea from messy description to MVP wireframe. Untangles
   the idea into a brief, researches users, competitors, scientific evidence,
@@ -11,7 +11,7 @@ description: >-
   designs yet. Not for adding a feature to an existing app. Writes no app code.
 ---
 
-# App research
+# Idea Untangler
 
 The person has an idea in their head, not a specification. Do the work for them and stop only where their judgement is needed.
 

@@ -2,6 +2,10 @@
 
 Bump the version in `.claude-plugin/plugin.json` whenever a change affects how the research, verdict or drawings behave.
 
+## 1.2.0
+
+- Renamed from App Research Plugin to Idea Untangler. The command is now `/untangle-idea`.
+
 ## 1.1.0
 
 - Added `financial-researcher`: how the app could earn money, and a rough yearly revenue hypothesis built on the user estimate.

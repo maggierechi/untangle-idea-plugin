@@ -1,10 +1,10 @@
-# App Research Plugin
+# Idea Untangler
 
 A Claude Code plugin for people with more app ideas than time. Explain an idea in your own words, as messy as it comes. It untangles the idea, researches whether it could work, tells you honestly, then plans the MVP and draws its wireframe.
 
 It never writes app code.
 
-One command: `/start-app-research`.
+One command: `/untangle-idea`.
 
 ## Why
 
@@ -17,7 +17,7 @@ This plugin does the repeated work and leaves you the three decisions that matte
 ```mermaid
 flowchart LR
   subgraph Entry["Entry"]
-    C["/start-app-research<br/>your idea, in your words"]
+    C["/untangle-idea<br/>your idea, in your words"]
   end
 
   R{"SKILL.md<br/>Check status"}
@@ -117,7 +117,7 @@ Files are saved in `concepts/<idea>/`, or in `docs/concept/` inside an app's own
 - **Sources.** Every fact is labelled **Read** (the page was opened), **Snippet** (seen only in search results) or **Assumption**.
 - **Numbers.** The number of possible users is a low, likely and high estimate with its steps shown. The revenue is a hypothesis built on the same numbers. Neither is a forecast.
 - **Bad news.** One agent's only job is to argue against the idea. Another argues for it, and neither sees the other's answer.
-- **Looking AI-made.** The look has to come from the app's own subject, and [ux-rules.md](skills/app-research/ux-rules.md) lists what to avoid.
+- **Looking AI-made.** The look has to come from the app's own subject, and [ux-rules.md](skills/idea-untangler/ux-rules.md) lists what to avoid.
 
 It is desk research. It does not replace talking to real users, and health, legal or financial decisions still need a professional.
 
@@ -126,8 +126,8 @@ It is desk research. It does not replace talking to real users, and health, lega
 In Claude Code in a terminal, run these one at a time:
 
 ```text
-/plugin marketplace add maggierechi/app-research-plugin
-/plugin install app-research-plugin@app-research-plugin
+/plugin marketplace add maggierechi/idea-untangler
+/plugin install idea-untangler@idea-untangler
 ```
 
 `/plugin` is not available in cloud chats. There, add the plugin to your Claude account and start a new chat.
@@ -137,11 +137,11 @@ Needs web search. Results are better when Claude can also open web pages.
 ## What's inside
 
 ```text
-app-research-plugin/
+idea-untangler/
 ├── .claude-plugin/              name, version and install listing
 ├── commands/
-│   └── start-app-research.md    the command
-├── skills/app-research/
+│   └── untangle-idea.md    the command
+├── skills/idea-untangler/
 │   ├── SKILL.md                 the order, the stops and the shared rules
 │   ├── untangle.md … prototype.md   one guide per step
 │   ├── ux-rules.md              how to avoid an AI-looking app

@@ -1,6 +1,6 @@
 ---
 name: idea-critic
-description: Argues against an app idea using the research, to find the reasons it would fail before anyone builds it. Used by the app-research skill.
+description: Argues against an app idea using the research, to find the reasons it would fail before anyone builds it. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

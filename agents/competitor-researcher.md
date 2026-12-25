@@ -1,6 +1,6 @@
 ---
 name: competitor-researcher
-description: Finds and compares the apps and other solutions an app idea would compete with, including what users love and complain about. Used by the app-research skill.
+description: Finds and compares the apps and other solutions an app idea would compete with, including what users love and complain about. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: reach-researcher
-description: Researches how people would find an app idea - where they already spend time, what they search for, and the cheapest way to reach the first 100 users. Used by the app-research skill.
+description: Researches how people would find an app idea - where they already spend time, what they search for, and the cheapest way to reach the first 100 users. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

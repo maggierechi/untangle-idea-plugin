@@ -1,6 +1,6 @@
 ---
 name: user-researcher
-description: Researches who would use an app idea, whether their problem is real, and how many people could use it. Used by the app-research skill.
+description: Researches who would use an app idea, whether their problem is real, and how many people could use it. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

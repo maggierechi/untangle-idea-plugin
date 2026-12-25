@@ -1,6 +1,6 @@
 ---
 name: idea-champion
-description: Makes the strongest honest case for an app idea using the research, to show why it could work. Used by the app-research skill.
+description: Makes the strongest honest case for an app idea using the research, to show why it could work. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

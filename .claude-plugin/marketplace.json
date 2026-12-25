@@ -1,10 +1,10 @@
 {
-  "name": "app-research-plugin",
+  "name": "idea-untangler",
   "description": "Research an app idea and plan its MVP before writing any code.",
   "owner": { "name": "Megi" },
   "plugins": [
     {
-      "name": "app-research-plugin",
+      "name": "idea-untangler",
       "source": "./",
       "description": "Explain an app idea once. Get user, competitor, science, UX, reach and financial research, a verdict, an MVP plan and a wireframe."
     }

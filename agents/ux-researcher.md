@@ -1,6 +1,6 @@
 ---
 name: ux-researcher
-description: Researches the user experience for an app idea - what works in similar apps, what annoys people, and ideas from outside the category. Used by the app-research skill.
+description: Researches the user experience for an app idea - what works in similar apps, what annoys people, and ideas from outside the category. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: financial-researcher
-description: Suggests how an app idea could earn money and gives a rough yearly revenue hypothesis based on the user estimate. Used by the app-research skill.
+description: Suggests how an app idea could earn money and gives a rough yearly revenue hypothesis based on the user estimate. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 

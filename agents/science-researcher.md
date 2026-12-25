@@ -1,6 +1,6 @@
 ---
 name: science-researcher
-description: Checks whether scientific studies support the way an app idea is meant to help people, and how strong that evidence is. Used by the app-research skill.
+description: Checks whether scientific studies support the way an app idea is meant to help people, and how strong that evidence is. Used by the idea-untangler skill.
 tools: WebSearch, WebFetch, Read
 ---
 
